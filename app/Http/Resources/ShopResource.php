@@ -1,0 +1,5 @@
+<?php
+namespace App\Http\Resources;
+use Illuminate\Http\Request;
+use Illuminate\Http\Resources\Json\JsonResource;
+class ShopResource extends JsonResource { public function toArray(Request $request): array { return ['id'=>$this->id,'owner_id'=>$this->owner_id,'name'=>$this->name,'slug'=>$this->slug,'description'=>$this->description,'logo'=>$this->logo,'status'=>$this->status,'rating'=>$this->rating]; } }
